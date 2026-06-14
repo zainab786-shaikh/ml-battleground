@@ -1,0 +1,8 @@
+{
+  "models": {
+    "refiner": "qwen2.5:3b",
+    "judge_reasoning": "deepseek-r1:8b",
+    "judge_analytical": "qwen2.5:7b"
+  },
+  "ollama_url": "http://localhost:11434"
+}
